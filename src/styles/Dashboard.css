@@ -1,0 +1,75 @@
+.purchaseOrder {
+  margin: 20px 0;
+}
+
+.sectionLine {
+  margin-bottom: 10px;
+  border: 0;
+  height: 2px;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.dashboard-cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.dashboard-card {
+  flex: 1;
+  min-width: 180px;
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  padding: 30px 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, background-color 0.3s;
+  position: relative;
+  overflow: hidden;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* hover effect with dynamic background */
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  background-color: var(--hover-color);
+}
+
+.cardIcon {
+  font-size: 36px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+  transition: transform 0.3s, color 0.3s;
+  color: var(--icon-color); /* default icon color */
+}
+
+.dashboard-card:hover .cardIcon {
+  color: #ffffff; /* icon turns white on hover */
+  transform: scale(1.1);
+}
+
+.dashboard-card h3 {
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s;
+  color: black;
+}
+
+.dashboard-card:hover h3 {
+  color: #ffffff; /* text turns white on hover */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .dashboard-cards {
+    flex-direction: column;
+  }
+  .dashboard-card {
+    min-width: 100%;
+  }
+}

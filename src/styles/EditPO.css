@@ -1,0 +1,68 @@
+.edit-po-container {
+  padding: 20px;
+}
+
+.ag-grid-wrapper {
+  width: 100%;
+  height: 400px;
+  margin-bottom: 20px;
+}
+
+.btn-add-rules {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.rules-section {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  background-color: #f9f9f9;
+}
+
+.item-rules-row {
+  margin-bottom: 12px;
+}
+
+.rule-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.rule-field label {
+  min-width: 100px;
+  font-weight: 500;
+}
+
+.rule-input {
+  flex: 1;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #3b82f6;
+  background-color: #e0f0ff;
+}
+
+.rule-select {
+  flex: 1;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #3b82f6;
+  background-color: #e0f0ff;
+}
+
+.btn-proceed {
+  margin-top: 15px;
+  background-color: #28a745;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}

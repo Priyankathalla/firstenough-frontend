@@ -1,0 +1,74 @@
+.direct-expenses-container {
+  padding: 20px;
+}
+
+.direct-expenses-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.direct-expenses-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-link {
+  text-decoration: none;
+}
+
+.btn-add {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-rules {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #ffc107;
+  color: black;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.ag-theme-custom {
+  height: 500px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.actions-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  font-size: 22px;
+  height: 100%;
+}
+
+.action-icon-view {
+  color: #007bff;
+  cursor: pointer;
+}
+
+.action-icon-edit {
+  color: #28a745;
+  cursor: pointer;
+}
+
+.action-icon-download {
+  color: #6c757d;
+  cursor: pointer;
+}

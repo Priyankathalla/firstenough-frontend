@@ -1,0 +1,119 @@
+.directExpensesFormPage {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #dfe7e5; /* light smoke background */
+  min-height: 100vh; 
+}
+
+.pageHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.submitOrderBtn {
+  background-color: #1d8b19;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.submitOrderBtn:hover {
+  background-color: #2563eb;
+}
+
+.addOrderForm {
+  background: #ffffff;
+  padding: 25px 40px 25px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: background 0.3s ease;
+}
+
+.form-twoColumn {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  margin-bottom: 15px;
+}
+
+.form-fullWidth {
+  margin-bottom: 15px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #3b82f6;
+  font-size: 16px;
+  background-color: #e0f0ff;
+  color: #0f172a;
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: #2563eb;
+  background-color: #d0e7ff;
+  box-shadow: 0 0 5px rgba(59,130,246,0.5);
+}
+
+.invoiceItemRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.invoiceItemRow input {
+  flex: 1;
+}
+
+.btn-remove {
+  background-color: #ef4444;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+
+.btn-remove:hover {
+  background-color: #b91c1c;
+}
+
+.addItemBtn {
+  background-color: #3b82f6;
+  color: #fff;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.2s;
+}
+
+.addItemBtn:hover {
+  background-color: #2563eb;
+}
+
+.submitWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .form-twoColumn {
+    grid-template-columns: 1fr;
+  }
+}

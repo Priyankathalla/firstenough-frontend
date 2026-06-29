@@ -1,0 +1,15 @@
+.breadcrumb {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.breadcrumb span {
+  display: inline;
+}
+
+.breadcrumb span:not(:last-child)::after {
+  content: " > ";
+  margin: 0 5px;
+  color: #888;
+}

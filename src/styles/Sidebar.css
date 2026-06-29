@@ -1,0 +1,58 @@
+.sidebar {
+  width: 200px;
+  background-color: #ffffff;
+  border-right: 1px solid #e0e0e0;
+  padding: 20px;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  margin-bottom: 12px;
+}
+
+.link {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.link:hover {
+  color: #ffffff;
+  background-color: #333;
+}
+
+.active {
+  color: #ffffff;
+  background-color: #3b82f6;
+}
+
+.sidebar-icon {
+  margin-right: 10px;
+  font-size: 18px;
+  transition: transform 0.2s;
+}
+
+.link:hover .sidebar-icon {
+  transform: translateY(-2px) scale(1.2);
+}
+
+/* Specific icon colors */
+.dashboard-icon { color: #f97316; }
+.profile-icon { color: #3b82f6; }
+.settings-icon { color: #10b981; }
+.logout-icon { color: #ef4444; }
+.edit-icon { color: #ffc107; } /* yellow/orange for Add Rules */
+
+
+
